@@ -1,0 +1,62 @@
+{
+  "category": "health-supplements",
+  "keywords": [
+    "vitamins",
+    "supplements",
+    "collagen",
+    "probiotics"
+  ],
+  "discoveredAt": "2026-07-18T17:08:16.255Z",
+  "count": 6,
+  "sources": [
+    {
+      "id": "src-1",
+      "url": "https://www.gardenoflife.com/collections/all",
+      "keyword": "vitamins",
+      "score": 46.8,
+      "type": "generic",
+      "robotsAllowed": true
+    },
+    {
+      "id": "src-2",
+      "url": "https://www.naturemade.com/collections/all",
+      "keyword": "vitamins",
+      "score": 46.8,
+      "type": "generic",
+      "robotsAllowed": false
+    },
+    {
+      "id": "src-3",
+      "url": "https://www.nfnstore.com/collections/all",
+      "keyword": "vitamins",
+      "score": 46.8,
+      "type": "generic",
+      "robotsAllowed": true
+    },
+    {
+      "id": "src-4",
+      "url": "https://www.bulkpowders.co.uk/collections/all",
+      "keyword": "vitamins",
+      "score": 46.8,
+      "type": "generic",
+      "robotsAllowed": true
+    },
+    {
+      "id": "src-5",
+      "url": "https://www.vitacost.com/products/supplements",
+      "keyword": "vitamins",
+      "score": 35.8,
+      "type": "generic",
+      "robotsAllowed": false
+    },
+    {
+      "id": "src-6",
+      "url": "https://www.iherb.com/c/supplements",
+      "keyword": "vitamins",
+      "score": 17.2,
+      "type": "generic",
+      "robotsAllowed": false
+    }
+  ],
+  "policy": "no-auth-required (LESSONS_LEARNED.md: 免授权直抓，可抓即上)"
+}

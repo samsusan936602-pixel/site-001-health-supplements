@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title description">
+  <title id="title">Vitalis product image placeholder</title>
+  <desc id="description">A neutral green background with the Vitalis leaf mark.</desc>
+  <rect width="800" height="800" fill="#eef5e8"/>
+  <circle cx="400" cy="340" r="128" fill="#2e7d32" opacity="0.12"/>
+  <path d="M400 454c-3-88 32-158 112-210-5 105-38 173-112 210Z" fill="#2e7d32"/>
+  <path d="M398 454c-74-37-111-96-111-179 82 31 119 90 111 179Z" fill="#58a65c"/>
+  <text x="400" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="8" fill="#1e4d22">VITALIS</text>
+</svg>

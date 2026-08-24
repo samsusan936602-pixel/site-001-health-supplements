@@ -1,0 +1,758 @@
+{
+  "generatedAt": "2026-07-18T17:49:20.319Z",
+  "site": {
+    "slug": "unknown",
+    "defaultCurrency": "USD"
+  },
+  "stats": {
+    "total": 10,
+    "passed": 10,
+    "failed": 1,
+    "duplicateImagesRejected": 0,
+    "genericImagesRejected": 0,
+    "brandOverlayRejected": 1,
+    "blurryRejected": 0
+  },
+  "products": [
+    {
+      "id": "micronized-creatine-monohydrate-5-g-drink-mix-powder",
+      "slug": "micronized-creatine-monohydrate-5-g-drink-mix-powder",
+      "sku": "micronized-creatine-monohydrate-5-g-drink-mix-powder",
+      "title": "Micronized Creatine Monohydrate 5 g Drink Mix Powder",
+      "description": "Micronized Creatine Monohydrate 5 g Drink Mix Powder",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/micronized-creatine-monohydrate-5-g-drink-mix-powder/main.webp",
+        "/images/products/micronized-creatine-monohydrate-5-g-drink-mix-powder/gallery-1.webp",
+        "/images/products/micronized-creatine-monohydrate-5-g-drink-mix-powder/gallery-2.webp",
+        "/images/products/micronized-creatine-monohydrate-5-g-drink-mix-powder/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "2000",
+        "Image Height": "2000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "40",
+            "90"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "micronized-creatine-monohydrate-5-g-drink-mix-powder-v1",
+          "sku": "HL000822",
+          "title": "40",
+          "options": {
+            "Variant": "40"
+          },
+          "price": 21.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NM_HL000822_PK002616_CREATINE_MONOHYDRATE_front_nf.png?v=1774475293",
+            "width": 2000,
+            "height": 2000,
+            "size": 1238691,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.859659897090171,
+            "blurScore": 358,
+            "aspectRatio": 1,
+            "imageHash": "4c3f3cf9132db55a355dbcb56f672d8b",
+            "passed": true
+          }
+        },
+        {
+          "id": "micronized-creatine-monohydrate-5-g-drink-mix-powder-v2",
+          "sku": "HL000664",
+          "title": "90",
+          "options": {
+            "Variant": "90"
+          },
+          "price": 32.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NM_HL000822_PK002616_CREATINE_MONOHYDRATE_front_nf.png?v=1774475293",
+            "width": 2000,
+            "height": 2000,
+            "size": 1238691,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.859659897090171,
+            "blurScore": 358,
+            "aspectRatio": 1,
+            "imageHash": "4c3f3cf9132db55a355dbcb56f672d8b",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.289Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "diabetes-health-pack-packets",
+      "slug": "diabetes-health-pack-packets",
+      "sku": "diabetes-health-pack-packets",
+      "title": "Diabetes Health Pack† Packets",
+      "description": "Diabetes Health Pack† Packets",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/diabetes-health-pack-packets/main.webp",
+        "/images/products/diabetes-health-pack-packets/gallery-1.webp",
+        "/images/products/diabetes-health-pack-packets/gallery-2.webp",
+        "/images/products/diabetes-health-pack-packets/gallery-3.webp",
+        "/images/products/diabetes-health-pack-packets/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "3000",
+        "Image Height": "3000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "30"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "diabetes-health-pack-packets-v1",
+          "sku": "1020",
+          "title": "30",
+          "options": {
+            "Variant": "30"
+          },
+          "price": 24.59,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NM1020PK001910DIABETESHEALTHPACKleft_1.png?v=1739990187",
+            "width": 3000,
+            "height": 3000,
+            "size": 2368455,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.851509280445727,
+            "blurScore": 200,
+            "aspectRatio": 1,
+            "imageHash": "7fd4a19635ec6b87e7dacaa9ea3260ce",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.292Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "digestive-enzymes-5-in-1-blend-chewable-tablets",
+      "slug": "digestive-enzymes-5-in-1-blend-chewable-tablets",
+      "sku": "digestive-enzymes-5-in-1-blend-chewable-tablets",
+      "title": "Digestive Enzymes 5-in-1 Blend Chewable Tablets",
+      "description": "Digestive Enzymes 5-in-1 Blend Chewable Tablets",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/digestive-enzymes-5-in-1-blend-chewable-tablets/main.webp",
+        "/images/products/digestive-enzymes-5-in-1-blend-chewable-tablets/gallery-1.webp",
+        "/images/products/digestive-enzymes-5-in-1-blend-chewable-tablets/gallery-2.webp",
+        "/images/products/digestive-enzymes-5-in-1-blend-chewable-tablets/gallery-3.webp",
+        "/images/products/digestive-enzymes-5-in-1-blend-chewable-tablets/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "2000",
+        "Image Height": "2000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "90"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "digestive-enzymes-5-in-1-blend-chewable-tablets-v1",
+          "sku": "HL000738",
+          "title": "90",
+          "options": {
+            "Variant": "90"
+          },
+          "price": 19.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NMHL000738PK002662DIGESTENZYMES_5A044150ccfrontnf.png?v=1766421126",
+            "width": 2000,
+            "height": 2000,
+            "size": 1237018,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8656892071206947,
+            "blurScore": 444,
+            "aspectRatio": 1,
+            "imageHash": "e4ad6f019ed99dbd5ec1f7dd41506170",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.292Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "glucosamine-chondroitin-complex-with-msm-triple-strength-vitamin-d3",
+      "slug": "glucosamine-chondroitin-complex-with-msm-triple-strength-vitamin-d3",
+      "sku": "glucosamine-chondroitin-complex-with-msm-triple-strength-vitamin-d3",
+      "title": "Glucosamine Chondroitin Complex with MSM Triple Strength‡ + Vitamin D3",
+      "description": "Glucosamine Chondroitin Complex with MSM Triple Strength‡ + Vitamin D3",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/glucosamine-chondroitin-complex-with-msm-triple-strength-vitamin-d3/main.webp",
+        "/images/products/glucosamine-chondroitin-complex-with-msm-triple-strength-vitamin-d3/gallery-1.webp",
+        "/images/products/glucosamine-chondroitin-complex-with-msm-triple-strength-vitamin-d3/gallery-2.webp",
+        "/images/products/glucosamine-chondroitin-complex-with-msm-triple-strength-vitamin-d3/gallery-3.webp",
+        "/images/products/glucosamine-chondroitin-complex-with-msm-triple-strength-vitamin-d3/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "2000",
+        "Image Height": "2000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "120"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "glucosamine-chondroitin-complex-with-msm-triple-strength-vitamin-d3-v1",
+          "sku": "HL000055",
+          "title": "120",
+          "options": {
+            "Variant": "120"
+          },
+          "price": 19.49,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NMHL000055PK002321GLUCOSAMINECHONDCOMPLEXMSM_5A008300ccfront.png?v=1757005867",
+            "width": 2000,
+            "height": 2000,
+            "size": 1334027,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8446809872225721,
+            "blurScore": 404,
+            "aspectRatio": 1,
+            "imageHash": "12c3d3afdab6aff11cb722895f0bc0ca",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.293Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "vitamin-d3-2000-iu-50-mcg-softgels",
+      "slug": "vitamin-d3-2000-iu-50-mcg-softgels",
+      "sku": "vitamin-d3-2000-iu-50-mcg-softgels",
+      "title": "Vitamin D3 2000 IU (50 mcg) Softgels",
+      "description": "Vitamin D3 2000 IU (50 mcg) Softgels",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/vitamin-d3-2000-iu-50-mcg-softgels/main.webp",
+        "/images/products/vitamin-d3-2000-iu-50-mcg-softgels/gallery-1.webp",
+        "/images/products/vitamin-d3-2000-iu-50-mcg-softgels/gallery-2.webp",
+        "/images/products/vitamin-d3-2000-iu-50-mcg-softgels/gallery-3.webp",
+        "/images/products/vitamin-d3-2000-iu-50-mcg-softgels/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "3000",
+        "Image Height": "3000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "90",
+            "250"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "vitamin-d3-2000-iu-50-mcg-softgels-v1",
+          "sku": "2585",
+          "title": "90",
+          "options": {
+            "Variant": "90"
+          },
+          "price": 10.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/products/NM2585PK000633VITD3front.png?v=1659119707",
+            "width": 3000,
+            "height": 3000,
+            "size": 1654677,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8594172668646869,
+            "blurScore": 95,
+            "aspectRatio": 1,
+            "imageHash": "66f766f2fab46638f4ece9455020d4ce",
+            "passed": true
+          }
+        },
+        {
+          "id": "vitamin-d3-2000-iu-50-mcg-softgels-v2",
+          "sku": "2678",
+          "title": "250",
+          "options": {
+            "Variant": "250"
+          },
+          "price": 23.69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/products/NM2585PK000633VITD3front.png?v=1659119707",
+            "width": 3000,
+            "height": 3000,
+            "size": 1654677,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8594172668646869,
+            "blurScore": 95,
+            "aspectRatio": 1,
+            "imageHash": "66f766f2fab46638f4ece9455020d4ce",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.293Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "cholestoff-plus-softgels",
+      "slug": "cholestoff-plus-softgels",
+      "sku": "cholestoff-plus-softgels",
+      "title": "CholestOff Plus Softgels",
+      "description": "CholestOff Plus Softgels",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/cholestoff-plus-softgels/main.webp",
+        "/images/products/cholestoff-plus-softgels/gallery-1.webp",
+        "/images/products/cholestoff-plus-softgels/gallery-2.webp",
+        "/images/products/cholestoff-plus-softgels/gallery-3.webp",
+        "/images/products/cholestoff-plus-softgels/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "3000",
+        "Image Height": "3000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "100"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "cholestoff-plus-softgels-v1",
+          "sku": "2788",
+          "title": "100",
+          "options": {
+            "Variant": "100"
+          },
+          "price": 33.29,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NM2788PK002211CHOLESTOFFPLUS_5A008300ccfront.png?v=1744390280",
+            "width": 3000,
+            "height": 3000,
+            "size": 2209427,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8621126503443928,
+            "blurScore": 125,
+            "aspectRatio": 1,
+            "imageHash": "ca30f12adc3ffdec738ce90cd256f41d",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.293Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "multivitamin-omega-3-gummies",
+      "slug": "multivitamin-omega-3-gummies",
+      "sku": "multivitamin-omega-3-gummies",
+      "title": "Multivitamin + Omega-3 Gummies",
+      "description": "Multivitamin + Omega-3 Gummies",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/multivitamin-omega-3-gummies/main.webp",
+        "/images/products/multivitamin-omega-3-gummies/gallery-1.webp",
+        "/images/products/multivitamin-omega-3-gummies/gallery-2.webp",
+        "/images/products/multivitamin-omega-3-gummies/gallery-3.webp",
+        "/images/products/multivitamin-omega-3-gummies/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "2000",
+        "Image Height": "2000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "80",
+            "140"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "multivitamin-omega-3-gummies-v1",
+          "sku": "4212",
+          "title": "80",
+          "options": {
+            "Variant": "80"
+          },
+          "price": 17.69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NM_4212_PK002788_MULTI_OMEGA-3_GUMMIES_5A009_500cc_front.png?v=1782951944",
+            "width": 2000,
+            "height": 2000,
+            "size": 2052558,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8635536696332384,
+            "blurScore": 495,
+            "aspectRatio": 1,
+            "imageHash": "922ea0c914f263160e8cfb10b0fc3a55",
+            "passed": true
+          }
+        },
+        {
+          "id": "multivitamin-omega-3-gummies-v2",
+          "sku": "4213",
+          "title": "140",
+          "options": {
+            "Variant": "140"
+          },
+          "price": 27.69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NM_4212_PK002788_MULTI_OMEGA-3_GUMMIES_5A009_500cc_front.png?v=1782951944",
+            "width": 2000,
+            "height": 2000,
+            "size": 2052558,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8635536696332384,
+            "blurScore": 495,
+            "aspectRatio": 1,
+            "imageHash": "922ea0c914f263160e8cfb10b0fc3a55",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.294Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "supergreens-with-prebiotic-fiber-powder-drink-mix",
+      "slug": "supergreens-with-prebiotic-fiber-powder-drink-mix",
+      "sku": "supergreens-with-prebiotic-fiber-powder-drink-mix",
+      "title": "SuperGreens with Prebiotic Fiber Powder Drink Mix",
+      "description": "SuperGreens with Prebiotic Fiber Powder Drink Mix",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/supergreens-with-prebiotic-fiber-powder-drink-mix/main.webp",
+        "/images/products/supergreens-with-prebiotic-fiber-powder-drink-mix/gallery-1.webp",
+        "/images/products/supergreens-with-prebiotic-fiber-powder-drink-mix/gallery-2.webp",
+        "/images/products/supergreens-with-prebiotic-fiber-powder-drink-mix/gallery-3.webp",
+        "/images/products/supergreens-with-prebiotic-fiber-powder-drink-mix/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "2000",
+        "Image Height": "2000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "25"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "supergreens-with-prebiotic-fiber-powder-drink-mix-v1",
+          "sku": "HL000741",
+          "title": "25",
+          "options": {
+            "Variant": "25"
+          },
+          "price": 39.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NMHL000741PK002705SUPERGREENSPWDRfrontnf.png?v=1766510145",
+            "width": 2000,
+            "height": 2000,
+            "size": 1446659,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.853878534807579,
+            "blurScore": 311,
+            "aspectRatio": 1,
+            "imageHash": "008cd347feb8e0e0c965019c2a1999b4",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.294Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "supergreens-with-2-billion-cfu-probiotics-capsules",
+      "slug": "supergreens-with-2-billion-cfu-probiotics-capsules",
+      "sku": "supergreens-with-2-billion-cfu-probiotics-capsules",
+      "title": "SuperGreens with 2 Billion CFU◆ Probiotics Capsules",
+      "description": "SuperGreens with 2 Billion CFU◆ Probiotics Capsules",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/supergreens-with-2-billion-cfu-probiotics-capsules/main.webp",
+        "/images/products/supergreens-with-2-billion-cfu-probiotics-capsules/gallery-1.webp",
+        "/images/products/supergreens-with-2-billion-cfu-probiotics-capsules/gallery-2.webp",
+        "/images/products/supergreens-with-2-billion-cfu-probiotics-capsules/gallery-3.webp",
+        "/images/products/supergreens-with-2-billion-cfu-probiotics-capsules/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "2000",
+        "Image Height": "2000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "75"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "supergreens-with-2-billion-cfu-probiotics-capsules-v1",
+          "sku": "HL000742",
+          "title": "75",
+          "options": {
+            "Variant": "75"
+          },
+          "price": 26.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NMHL000742PK002706SUPERGREENS_5A007225ccfront.png?v=1766510164",
+            "width": 2000,
+            "height": 2000,
+            "size": 1464011,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8345623922267811,
+            "blurScore": 404,
+            "aspectRatio": 1,
+            "imageHash": "73076da786a3d20f211ba7475d003c73",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.294Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "triple-action-biotic-gummies",
+      "slug": "triple-action-biotic-gummies",
+      "sku": "triple-action-biotic-gummies",
+      "title": "Triple-Action Biotic Gummies",
+      "description": "Triple-Action Biotic Gummies",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/triple-action-biotic-gummies/main.webp",
+        "/images/products/triple-action-biotic-gummies/gallery-1.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.naturemade.com/collections/all",
+        "Source Type": "generic",
+        "Image Width": "2000",
+        "Image Height": "2000"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "48"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "triple-action-biotic-gummies-v1",
+          "sku": "HL000823",
+          "title": "48",
+          "options": {
+            "Variant": "48"
+          },
+          "price": 27.99,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0066/7569/3639/files/NMHL000823PK002609TRIPLEBIOTICGUMMIES_5A223400ccfrontnf.png?v=1766424856",
+            "width": 2000,
+            "height": 2000,
+            "size": 1999083,
+            "format": "png",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.8761511563773696,
+            "blurScore": 465,
+            "aspectRatio": 1,
+            "imageHash": "4af0db1c1991d9cbd57300b762852cc9",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.naturemade.com/collections/all",
+        "capturedAt": "2026-07-18T17:49:27.294Z",
+        "status": "temporary-source"
+      }
+    }
+  ]
+}

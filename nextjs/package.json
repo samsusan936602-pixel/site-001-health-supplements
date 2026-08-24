@@ -1,0 +1,33 @@
+{
+  "name": "Vitalis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "node --test tests/product-seo.test.mts tests/site-contract.test.mjs tests/product-selection.test.mjs tests/checkout-catalog.test.mts tests/checkout-session.test.mts tests/checkout-integration.test.mjs tests/cart-persistence.test.mjs tests/auth-service.test.mts tests/auth-routes.test.mts"
+  },
+  "dependencies": {
+    "@stripe/stripe-js": "^9.12.1",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.0",
+    "framer-motion": "^11.0.0",
+    "lucide-react": "^0.460.0",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "stripe": "^22.4.0",
+    "tailwind-merge": "^2.5.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
